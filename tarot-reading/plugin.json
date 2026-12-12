@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tarot-reading",
+  "displayName": "Archetype Journal",
+  "version": "1.0.0",
+  "description": "Reflect on decisions and develop character or plot ideas through saved tarot archetypes, personal notes and visual spread cards.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Veotara",
+    "url": "https://veotara.com"
+  },
+  "homepage": "https://veotara.com/en/mcp",
+  "keywords": [
+    "archetypes",
+    "journaling",
+    "storytelling",
+    "creative"
+  ],
+  "skills": "./skills/",
+  "suggestedPrompts": [
+    "Help me focus this decision into a reflection question, then let me choose card backs.",
+    "Explore my novel protagonistâ€™s dilemma through a tarot archetype spread. Show free meanings before quoting the visual report.",
+    "Reopen my earlier reading, compare its delivered interpretation and save a personal reflection note."
+  ],
+  "license": "MIT"
+}
