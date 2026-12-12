@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#2D1E52"/>
+      <stop offset="100%" stop-color="#100B20"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6DF9B"/>
+      <stop offset="100%" stop-color="#C49B4E"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- Tarot Card Frame -->
+  <rect x="34" y="18" width="60" height="92" rx="10" fill="#181130" stroke="url(#gold)" stroke-width="2.5"/>
+  <rect x="40" y="24" width="48" height="80" rx="6" fill="none" stroke="#E2C275" stroke-opacity="0.45" stroke-width="1.2"/>
+  <!-- Eight-pointed Archetype Star -->
+  <path d="M64 36L68 54L82 58L68 62L64 80L60 62L46 58L60 54Z" fill="url(#gold)"/>
+  <!-- Crescent & Sparkles -->
+  <path d="M56 92A10 10 0 0 0 72 92A8 8 0 0 1 56 92Z" fill="#F6DF9B"/>
+  <circle cx="22" cy="40" r="2.5" fill="#F6DF9B" fill-opacity="0.7"/>
+  <circle cx="106" cy="86" r="2.5" fill="#F6DF9B" fill-opacity="0.7"/>
+</svg>
